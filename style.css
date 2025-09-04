@@ -1,0 +1,45 @@
+/*html,body{
+    height:100%;
+    width:100%;
+    margin: 0;
+    padding: 0;
+}
+
+ul{
+    display: flex;
+    background-color: magenta;
+    margin: 0;
+    padding: 5px 0;
+    color: aqua;
+}
+ul li{
+    list-style: none;
+    margin: 0 23px;
+}*/
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    display: flex;
+    background: cyan;
+}
+
+nav li{
+    list-style: none;
+    padding: 0 23px; 
+} 
+
+/* html,body{
+    height: 100%;
+    width: 100%;
+    font-size: 25px;
+    color: blue;
+} */
